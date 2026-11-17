@@ -7,6 +7,9 @@ I'm gonna try and keep track of the super big updates here! (˶˃ ᵕ ˂˶) .ᐟ
 .・。.・゜✭・.・✫・゜・。. 
 
 ## Updates and Changes:
+
+11-16-2026:I have returned with a new <a href="/blog/2026~11~16">Blog Post</a> and added some newer projects to my <a href="/collections/crafts">Crafts</a>! The source code section of the website is somewhat broken because the tool I used to display the code is being weird, but I'll be looking for a fix!
+
 5-1-2026: I made a new <a href="/blog/2026~05~01">Blog Post</a>, fixed up some broken links, and updated my favorite song!
 
 2-18-2026: First big update in a bit, but I'm slowly adding credits to my graphics hoards!! It's going slowly, but it feels like something important to do :D
